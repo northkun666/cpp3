@@ -1,0 +1,160 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3
+					],
+					"jsonFile" : "directory-.-Debug-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "lib-math",
+					"jsonFile" : "directory-lib-math-Debug-13d600f2c301b0b32100.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "lib-math",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "lib-math-x",
+					"jsonFile" : "directory-lib-math-x-Debug-039d33381c9336ae4006.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "lib-math-x",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "use-lib-math",
+					"jsonFile" : "directory-use-lib-math-Debug-268a6a4649d58b81ab8d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 3,
+					"source" : "use-lib-math",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "lib-math-cmake-solution"
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "lib-math",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "lib-math-x",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "use-lib-math",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "lib-math::@f56c7aaddc7d5b85f0bb",
+					"jsonFile" : "target-lib-math-Debug-7696587241e1a00e7d32.json",
+					"name" : "lib-math",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "lib-math-x::@fadf355590070ad221cf",
+					"jsonFile" : "target-lib-math-x-Debug-8dc1af3d59e1020c094e.json",
+					"name" : "lib-math-x",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "use-lib-math::@b1f64d36ef506cdb7e74",
+					"jsonFile" : "target-use-lib-math-Debug-3e3d0b264d20e7e3ff40.json",
+					"name" : "use-lib-math",
+					"projectIndex" : 3
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "F:/cppgiszy/build",
+		"source" : "F:/cppgiszy"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	}
+}

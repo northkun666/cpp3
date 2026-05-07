@@ -1,0 +1,20 @@
+[
+{
+  "directory": "F:/cppgiszy/build/lib-math",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/lib-math.dir/includes_CXX.rsp -g -o CMakeFiles\\lib-math.dir\\private\\lib-math.cpp.obj -c F:\\cppgiszy\\lib-math\\private\\lib-math.cpp",
+  "file": "F:/cppgiszy/lib-math/private/lib-math.cpp",
+  "output": "lib-math/CMakeFiles/lib-math.dir/private/lib-math.cpp.obj"
+},
+{
+  "directory": "F:/cppgiszy/build/lib-math-x",
+  "command": "C:\\mingw64\\bin\\g++.exe -Dlib_math_x_EXPORTS @CMakeFiles/lib-math-x.dir/includes_CXX.rsp -g -o CMakeFiles\\lib-math-x.dir\\private\\lib-math-x.cpp.obj -c F:\\cppgiszy\\lib-math-x\\private\\lib-math-x.cpp",
+  "file": "F:/cppgiszy/lib-math-x/private/lib-math-x.cpp",
+  "output": "lib-math-x/CMakeFiles/lib-math-x.dir/private/lib-math-x.cpp.obj"
+},
+{
+  "directory": "F:/cppgiszy/build/use-lib-math",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/use-lib-math.dir/includes_CXX.rsp -g -o CMakeFiles\\use-lib-math.dir\\hello-world-cmake.cpp.obj -c F:\\cppgiszy\\use-lib-math\\hello-world-cmake.cpp",
+  "file": "F:/cppgiszy/use-lib-math/hello-world-cmake.cpp",
+  "output": "use-lib-math/CMakeFiles/use-lib-math.dir/hello-world-cmake.cpp.obj"
+}
+]

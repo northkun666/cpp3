@@ -1,0 +1,2 @@
+C:\mingw64\bin\ar.exe qc ..\bin\liblib-math.a "CMakeFiles/lib-math.dir/private/lib-math.cpp.obj"
+C:\mingw64\bin\ranlib.exe ..\bin\liblib-math.a

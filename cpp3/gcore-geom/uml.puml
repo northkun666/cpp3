@@ -1,0 +1,94 @@
+@startuml
+
+package gcore {
+    class GUnknown {
+        +~GUnknown()
+    }
+
+    interface IReadFile {
+        +GetFileName() : const string&
+        +Eof() : bool
+        +Read(void* pBuffer, u32 bufferSize, u32* pReadSize) : void
+        +ReadValue(T& val) : void
+    }
+
+    interface IWriteFile {
+        +GetFileName() : const string&
+        +Write(void* pBuffer, u32 bufferSize) : void
+        +WriteValue(T& val) : void
+    }
+
+    class GGeometry {
+        +GGeometry()
+        +~GGeometry()
+        +GetBoundingBox() : GBox2dd
+        +Clone() : GGeometry*
+        +GetGeometryType() : EnumGeometryType
+        +Save(IWriteFile* pStream) : void
+        +Load(IReadFile* pStream) : void
+        +Transform(ITransform* pTransformer) : void
+        +CreateFromStream(IReadFile* pStream) : GGeometry*
+        +SaveToStream(GGeometry* pGeometry, IWriteFile* pStream) : void
+        +CreateFromWKT(const char* wkt) : GGeometry*
+    }
+
+    class GMemoReadFile {
+        +GMemoReadFile(void* buffer, u32 size, const string& name)
+        +~GMemoReadFile()
+        +GetFileName() : const string&
+        +Eof() : bool
+        +Read(void* pBuffer, u32 bufferSize, u32* pReadSize) : void
+        +Create(const void* buffer, u32 size, const string& name) : GMemoReadFile*
+        +Buffer : u8*
+        +BufferSize : u32
+        +Pointer : u8*
+        +Name : string
+    }
+
+    class GMemoWriteFile {
+        +GMemoWriteFile(const string& name)
+        +~GMemoWriteFile()
+        +GetFileName() : const string&
+        +Write(void* pBuffer, u32 bufferSize) : void
+        +GetBuffer() : u8*
+        +GetDataSize() : u32
+        +Reset() : void
+        +Create(const string& name) : GMemoWriteFile*
+        +Buffer : u8*
+        +BufferSize : u32
+        +DataSize : u32
+        +Name : string
+    }
+
+    class CReadFile {
+        +CReadFile(const string& fn, FILE* file)
+        +~CReadFile()
+        +GetFileName() : const string&
+        +Eof() : bool
+        +Read(void* pBuffer, u32 bufferSize, u32* pReadSize) : void
+    }
+
+    class CWriteFile {
+        +CWriteFile(const string& fn, FILE* file)
+        +~CWriteFile()
+        +GetFileName() : const string&
+        +Write(void* pBuffer, u32 bufferSize) : void
+    }
+
+    GUnknown <|-- IReadFile
+    GUnknown <|-- IWriteFile
+    GUnknown <|-- GGeometry
+    GUnknown <|-- GMemoReadFile
+    GUnknown <|-- GMemoWriteFile
+    GUnknown <|-- CReadFile
+    GUnknown <|-- CWriteFile
+
+    IReadFile <|.. GMemoReadFile
+    IWriteFile <|.. GMemoWriteFile
+    IReadFile <|.. CReadFile
+    IWriteFile <|.. CWriteFile
+
+    GGeometry ..> IWriteFile : uses
+    GGeometry ..> IReadFile : uses
+}
+@enduml

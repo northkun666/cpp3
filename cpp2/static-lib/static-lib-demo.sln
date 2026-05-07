@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1300
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "shaping", "shaping\shaping.vcxproj", "{9FEE1FE0-30EF-49D5-92FC-44FCCB5FF2FF}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "shaping-test", "shaping-test\shaping-test.vcxproj", "{0723AAA4-2E65-48EE-8EED-C68575372BB7}"
+	ProjectSection(ProjectDependencies) = postProject
+		{9FEE1FE0-30EF-49D5-92FC-44FCCB5FF2FF} = {9FEE1FE0-30EF-49D5-92FC-44FCCB5FF2FF}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9FEE1FE0-30EF-49D5-92FC-44FCCB5FF2FF}.Debug|x64.ActiveCfg = Debug|x64
+		{9FEE1FE0-30EF-49D5-92FC-44FCCB5FF2FF}.Debug|x64.Build.0 = Debug|x64
+		{9FEE1FE0-30EF-49D5-92FC-44FCCB5FF2FF}.Debug|x86.ActiveCfg = Debug|Win32
+		{9FEE1FE0-30EF-49D5-92FC-44FCCB5FF2FF}.Debug|x86.Build.0 = Debug|Win32
+		{9FEE1FE0-30EF-49D5-92FC-44FCCB5FF2FF}.Release|x64.ActiveCfg = Release|x64
+		{9FEE1FE0-30EF-49D5-92FC-44FCCB5FF2FF}.Release|x64.Build.0 = Release|x64
+		{9FEE1FE0-30EF-49D5-92FC-44FCCB5FF2FF}.Release|x86.ActiveCfg = Release|Win32
+		{9FEE1FE0-30EF-49D5-92FC-44FCCB5FF2FF}.Release|x86.Build.0 = Release|Win32
+		{0723AAA4-2E65-48EE-8EED-C68575372BB7}.Debug|x64.ActiveCfg = Debug|x64
+		{0723AAA4-2E65-48EE-8EED-C68575372BB7}.Debug|x64.Build.0 = Debug|x64
+		{0723AAA4-2E65-48EE-8EED-C68575372BB7}.Debug|x86.ActiveCfg = Debug|Win32
+		{0723AAA4-2E65-48EE-8EED-C68575372BB7}.Debug|x86.Build.0 = Debug|Win32
+		{0723AAA4-2E65-48EE-8EED-C68575372BB7}.Release|x64.ActiveCfg = Release|x64
+		{0723AAA4-2E65-48EE-8EED-C68575372BB7}.Release|x64.Build.0 = Release|x64
+		{0723AAA4-2E65-48EE-8EED-C68575372BB7}.Release|x86.ActiveCfg = Release|Win32
+		{0723AAA4-2E65-48EE-8EED-C68575372BB7}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {963E77D3-4917-45DE-A6A5-708A63ADDC09}
+	EndGlobalSection
+EndGlobal

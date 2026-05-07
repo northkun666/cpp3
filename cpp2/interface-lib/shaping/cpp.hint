@@ -1,0 +1,2 @@
+#define SHAPING_API __declspec(dllexport)
+#define SHAPING_API __declspec(dllimport)

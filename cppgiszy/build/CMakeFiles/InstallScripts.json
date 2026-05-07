@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"F:/cppgiszy/build/cmake_install.cmake",
+		"F:/cppgiszy/build/lib-math/cmake_install.cmake",
+		"F:/cppgiszy/build/lib-math-x/cmake_install.cmake",
+		"F:/cppgiszy/build/use-lib-math/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
